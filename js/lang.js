@@ -20,7 +20,7 @@ window.LANG = {
     session: 'Your session', priorities: 'Your priorities', wotd: 'Phrase of the day', speakToday: 'Let’s talk today',
     stepWords: 'Words', stepGrammar: 'Verbs & grammar', stepSpeak: 'Speak',
     questions: 'Questions', speakAloud: 'Speak up', wellDone: 'Well done!',
-    review: 'Review', synonyms: 'Synonyms', themes: 'Themes', inLang: 'En anglais',
+    review: 'Review', synonyms: 'Synonyms', themes: 'Themes', games: 'Games', inLang: 'En anglais',
     conjugator: 'Verb forms', verbsEyebrow: 'Verbes',
     verbsLead: 'Verbes irréguliers et choix du temps en contexte. En mode intelligent, l’entraîneur insiste sur tes points faibles (present perfect, past perfect, conditionnels, passif) et te ressert les verbes ratés.',
     soundsLead: 'Les sons et accents toniques qui trahissent un francophone, même à niveau avancé. Écoute une voix native, répète, et le micro vérifie que tu es compris.',
