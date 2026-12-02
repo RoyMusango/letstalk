@@ -390,7 +390,84 @@
   };
 
   // Points de grammaire dans l'ordre de présentation ; autres sujets utilisés par l'IA pour classer ses corrections
-  const ORDER = ['past_vs_perfect', 'narrative_tenses', 'future_forms', 'conditionals', 'modals_deduction', 'passive', 'reported_speech', 'relative_clauses', 'gerund_infinitive', 'articles', 'countability', 'prepositions', 'false_friends', 'irregular_verbs', 'inversion', 'wishes', 'registro'];
+  T.used_to = {
+    label: 'Used to, would, be used to', level: 'B2',
+    hint: 'used to, would, be used to ou get used to (forme correcte)',
+    fiche: `
+<p><b>used to + base verbale</b> : habitude ou état <b>passé et terminé</b>. <i>I <b>used to</b> live in Charleroi.</i> Négation et question : <i>I <b>didn’t use to</b> like coffee. <b>Did</b> you <b>use to</b> play football?</i></p>
+<p><b>would + base verbale</b> : habitude répétée dans un récit, jamais pour un état. <i>Every summer we <b>would</b> drive to Spain.</i> mais <i>I <b>used to</b> have a scooter</i> (pas « would have »).</p>
+<p><b>be used to + -ing ou nom</b> : être habitué. <i>I’m <b>used to</b> working late.</i><br>
+<b>get used to + -ing ou nom</b> : s’habituer. <i>I’m slowly <b>getting used to</b> the Spanish timetable.</i></p>
+<p>Astuce : si tu peux traduire par « habitué », c’est <b>be</b> ou <b>get used to</b>, suivi de <b>-ing</b>.</p>`,
+    bank: [
+      { q: 'When I was a student, I ___ work in a supermarket at weekends.', a: ['used to', 'would'], hint: 'Habitude passée, terminée' },
+      { q: 'I’m not ___ to speaking English all day yet.', a: ['used'], hint: 'be ___ to : être habitué' },
+      { q: 'It took me months to get used to ___ dinner at 10 pm.', a: ['having', 'eating'], hint: 'have ou eat, après get used to' },
+      { q: 'I ___ have a scooter, but I sold it last year.', a: ['used to'], hint: 'État ou possession passés (pas would)', expl: 'Would ne s’emploie pas pour un état ou une possession.' },
+      { q: 'Did you ___ play football as a kid?', a: ['use to'], hint: 'used to à la forme interrogative' },
+      { q: 'She has worked nights for years, so she’s used to ___ up late.', a: ['staying'], hint: 'stay, après be used to' },
+      { q: 'Every Sunday, my grandfather ___ tell us stories about the war.', a: ['would', 'used to'], hint: 'Habitude répétée dans un récit' },
+      { q: 'I’ll never get used to (drive) ___ on the left.', a: ['driving'] },
+      { q: 'Back then, banks ___ open on Saturdays.', a: ['didn’t use to', "didn't use to", 'did not use to'], hint: 'used to à la forme négative' },
+      { q: 'Working in English was hard at first, but I’m ___ it now.', a: ['used to'], opts: ['used to', 'use to', 'using to'] },
+      { q: 'Are you getting used to ___ in Barcelona?', a: ['living'], hint: 'live, après get used to' },
+    ],
+    speak: ['Describe how your life used to be before university, and what has changed since.', 'What was the hardest thing to get used to when you started your internship?', 'Tell a childhood memory using both would and used to.'],
+  };
+
+  T.cleft = {
+    label: 'Mettre en relief', level: 'C1',
+    hint: 'Structure d’emphase (what…, it is… that, all…, the reason… is that)',
+    fiche: `
+<p>Pour insister, l’anglais déplace l’information, comme « c’est… qui » ou « ce que…, c’est » en français : ce sont les <b>cleft sentences</b>.</p>
+<p><b>What + proposition + is/was</b> : <i><b>What</b> we need <b>is</b> more data.</i> (Ce dont on a besoin, c’est…) · <i><b>What</b> surprised me <b>was</b> the cost.</i></p>
+<p><b>It is/was … who/that</b> : <i><b>It was</b> my supervisor <b>who</b> suggested RAG.</i> · <i><b>It’s</b> the latency <b>that</b> worries me.</i></p>
+<p><b>All</b> = seulement : <i><b>All</b> I want <b>is</b> a clear answer.</i> · <b>The reason (why)… is that</b> : <i><b>The reason</b> we chose Mistral <b>is that</b> it runs on-premise.</i></p>
+<p>À l’oral : <i><b>The thing is</b>, …</i> · <i><b>What I mean is</b>, …</i> · <i><b>What happened was</b>, …</i> Ces débuts de phrase te laissent aussi le temps de réfléchir.</p>`,
+    bank: [
+      { q: 'We need more labelled data. → ___ we need is more labelled data.', a: ['what'], hint: 'Mise en relief : « ce dont »' },
+      { q: 'My supervisor suggested RAG. → It was my supervisor ___ suggested RAG.', a: ['who', 'that'], hint: 'Pronom relatif (personne)' },
+      { q: 'The cost surprised me. → What surprised me ___ the cost.', a: ['was'], hint: 'be au past simple' },
+      { q: 'I only want a clear answer. → ___ I want is a clear answer.', a: ['all'], hint: 'Mise en relief : « tout ce que » (= seulement)' },
+      { q: 'We chose Mistral because it runs on-premise. → The reason we chose Mistral is ___ it runs on-premise.', a: ['that'], hint: 'Conjonction après « the reason… is »' },
+      { q: 'The latency worries me. → ___ the latency that worries me.', a: ['it’s', "it's", 'it is'], hint: 'it + be au présent' },
+      { q: 'The ___ is, we don’t have access to client data.', a: ['thing', 'problem'], hint: 'Expression orale : « le truc, c’est que »' },
+      { q: 'I didn’t mean that. → What I ___ was that the timeline is tight.', a: ['meant'], hint: 'mean au past simple' },
+      { q: 'Barça won the league, not Real. → It was Barça ___ won the league.', a: ['that', 'who', 'which'], hint: 'Relatif après « it was… »' },
+      { q: 'I love the atmosphere. → What I love ___ the atmosphere.', a: ['is'], hint: 'be au présent' },
+    ],
+    speak: ['Explain what you liked most about your internship, starting with “What I liked most was…”.', 'Defend a choice you made in your thesis with “The reason… is that…” and “It was… that…”.'],
+  };
+
+  T.linking = {
+    label: 'Connecteurs logiques', level: 'B2-C1',
+    hint: 'Connecteur logique adapté (opposition, cause, conséquence, but)',
+    fiche: `
+<table><tr><th>Sens</th><th>+ sujet et verbe</th><th>+ nom ou -ing</th></tr>
+<tr><td>Opposition</td><td>although, even though, whereas</td><td>despite, in spite of</td></tr>
+<tr><td>Cause</td><td>because, since, as</td><td>because of, due to, owing to</td></tr>
+<tr><td>Conséquence</td><td>so ; en début de phrase : therefore, as a result</td><td></td></tr>
+<tr><td>But</td><td>so that</td><td>to, in order to, so as to (+ verbe)</td></tr></table>
+<p><b>However</b> et <b>therefore</b> ouvrent une nouvelle phrase, suivis d’une virgule : <i>The model is accurate. <b>However</b>, it is slow.</i></p>
+<p>Piège : <b>despite</b> ne prend jamais <i>of</i> ; <b>in spite of</b> en prend toujours un. Et jamais <i>despite</i> + sujet + verbe : dis <i>despite <b>the fact that</b></i>.</p>
+<p><b>Whereas</b> compare deux faits : <i>Retail banks serve individuals, <b>whereas</b> investment banks serve corporations.</i></p>`,
+    bank: [
+      { q: '___ the model is accurate, it is far too slow for production.', a: ['although', 'even though', 'though', 'while'], hint: 'Opposition + sujet et verbe' },
+      { q: '___ the delays, we delivered the project on time.', a: ['despite', 'in spite of'], hint: 'Opposition + nom' },
+      { q: 'The data was incomplete. ___, the results must be treated with caution.', a: ['therefore', 'consequently', 'as a result', 'hence', 'thus'], hint: 'Conséquence, en début de phrase' },
+      { q: 'The flight was cancelled ___ the strike.', a: ['because of', 'due to', 'owing to'], hint: 'Cause + nom' },
+      { q: 'We anonymised the data ___ comply with the GDPR.', a: ['to', 'in order to', 'so as to'], hint: 'But + verbe' },
+      { q: 'Retail banks serve individuals, ___ investment banks work with corporations.', a: ['whereas', 'while'], hint: 'Comparer deux faits opposés' },
+      { q: 'In spite ___ the rain, the stadium was full.', a: ['of'], hint: 'Préposition après in spite' },
+      { q: 'I printed the slides ___ everyone could follow.', a: ['so that', 'so'], hint: 'But + sujet et verbe' },
+      { q: 'The approach is promising. ___, it has not been tested on real data.', a: ['however', 'nevertheless', 'nonetheless'], hint: 'Opposition, en début de phrase' },
+      { q: 'Despite ___ tired, she finished the report.', a: ['being', 'feeling'], hint: 'be ou feel, après despite' },
+      { q: 'He got the job ___ his lack of experience.', a: ['despite'], opts: ['despite', 'although', 'however'] },
+    ],
+    speak: ['Present the pros and cons of using LLMs in banking, with at least four different linking words.', 'Compare life in Brussels and in Barcelona using whereas, although and despite.'],
+  };
+
+  const ORDER = ['past_vs_perfect', 'narrative_tenses', 'used_to', 'future_forms', 'conditionals', 'modals_deduction', 'passive', 'reported_speech', 'relative_clauses', 'gerund_infinitive', 'articles', 'countability', 'prepositions', 'false_friends', 'irregular_verbs', 'inversion', 'cleft', 'wishes', 'linking', 'registro'];
   const EXTRA_TOPICS = { naturalness: 'Naturel, idiomatique', vocabulario: 'Vocabulaire', pronunciacion: 'Prononciation', otro: 'Autre' };
 
   global.GRAMMAR = { TOPICS: T, ORDER, EXTRA_TOPICS };

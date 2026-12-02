@@ -362,6 +362,132 @@ sort of / kind of | un peu, plus ou moins | somewhat
 Fair enough. | Ça se tient, d’accord. | Okay, that’s reasonable.
 I’m keen on … | J’aime bien… | I’m into
 ` },
+    moving: { label: 'S’installer à l’étranger', prio: 2, words: `
+to rent a flat | louer un appartement | to lease a flat
+the landlord | le propriétaire (bailleur) | the landlady; the property owner
+the deposit | la caution | the security deposit
+the lease | le bail | the tenancy agreement; the rental contract
+bills included | charges comprises | utilities included
+to move in | emménager | to move into a flat
+to move out | quitter un logement | to vacate (soutenu)
+a flatmate | un colocataire | a housemate; a roommate (US)
+to open a bank account | ouvrir un compte bancaire | to set up a bank account
+proof of address | un justificatif de domicile | a utility bill
+to register your address | s'inscrire à la commune | to register with the town hall
+a residence permit | un titre de séjour | a residence card
+to fill in a form | remplir un formulaire | to fill out a form (US); to complete a form
+to book an appointment | prendre rendez-vous | to make an appointment
+a phone contract | un abonnement téléphonique | a SIM-only deal; a pay-as-you-go plan
+a travel card | un abonnement de transport | a season ticket; a monthly pass
+red tape | la paperasse | bureaucracy; paperwork
+homesick | qui a le mal du pays | missing home
+to settle in | s'adapter, prendre ses marques | to find your feet
+to get the keys | récupérer les clés | to collect the keys
+` },
+    emails: { label: 'Courriels professionnels', prio: 2, words: `
+I hope this email finds you well | J'espère que vous allez bien | I hope you are well
+I am writing to enquire about | Je vous écris pour me renseigner sur | I am writing regarding
+Further to our conversation | Suite à notre conversation | Following our discussion
+Please find attached | Veuillez trouver ci-joint | I have attached
+I would be grateful if you could | Je vous serais reconnaissant de | I would appreciate it if you could
+Could you please confirm | Pourriez-vous confirmer | Would you mind confirming
+at your earliest convenience | dès que possible (poli) | as soon as possible; when you have a moment
+I apologise for the delay | Je vous prie d'excuser le retard | Sorry for the late reply
+to follow up on | faire suite à, relancer | to chase up (familier)
+a gentle reminder | un petit rappel | a quick reminder
+to reschedule | reporter, reprogrammer | to move; to postpone
+to copy someone in | mettre quelqu'un en copie | to cc someone
+Thank you in advance | Merci d'avance | Many thanks in advance
+Do not hesitate to contact me | N'hésitez pas à me contacter | Feel free to get in touch
+I look forward to hearing from you | Dans l'attente de votre réponse | I look forward to your reply
+Yours sincerely | Veuillez agréer... (destinataire nommé) | Yours faithfully (destinataire inconnu)
+an out-of-office reply | une réponse automatique d'absence | an automatic reply
+to keep someone in the loop | tenir quelqu'un informé | to loop someone in
+as discussed | comme convenu | as agreed
+Best wishes | Bien à vous (plus chaleureux) | All the best
+` },
+    data: { label: 'Données & statistiques', prio: 2, words: `
+a dataset | un jeu de données | a data set; a corpus
+a sample | un échantillon | a subset
+the mean | la moyenne | the average
+the median | la médiane
+the standard deviation | l'écart type | the spread
+an outlier | une valeur aberrante | an anomaly
+a trend | une tendance | a pattern
+to increase sharply | augmenter fortement | to soar; to surge
+to decrease slightly | baisser légèrement | to dip; to fall slightly
+to level off | se stabiliser | to plateau; to stabilise
+to peak | atteindre un pic | to reach a high
+a correlation | une corrélation | a relationship; a link
+statistically significant | statistiquement significatif
+a bar chart | un diagramme en barres | a bar graph
+a pie chart | un diagramme circulaire | a pie graph
+the horizontal axis | l'axe des abscisses | the x-axis
+a percentage point | un point de pourcentage
+to round up | arrondir au supérieur | to round off
+roughly | environ | approximately; around
+to double | doubler | to increase twofold
+` },
+    feelings: { label: 'Émotions & opinions', prio: 2, words: `
+to be thrilled | être ravi | to be delighted; to be over the moon
+to be fed up with | en avoir marre de | to be sick of; to be tired of
+to be worried about | s'inquiéter de | to be concerned about; to be anxious about
+to look forward to | avoir hâte de | to be excited about
+it gets on my nerves | ça m'énerve | it annoys me; it drives me mad
+to be relieved | être soulagé
+to be swamped | être débordé | to be snowed under; to be overwhelmed
+I'm not too keen on | je n'aime pas trop | I'm not a big fan of
+I can't stand | je ne supporte pas | I can't bear
+to my mind | à mon avis | in my view; as far as I'm concerned
+I couldn't agree more | je suis entièrement d'accord | absolutely; exactly
+I see your point, but | je comprends ton point de vue, mais | fair enough, but
+that's a fair point | c'est une remarque juste | good point
+I'm in two minds | j'hésite | I'm torn; I'm undecided
+to take something with a pinch of salt | prendre quelque chose avec des pincettes | to be sceptical about something
+it's not my cup of tea | ce n'est pas mon truc | it's not really my thing
+to have mixed feelings | avoir des sentiments partagés | to feel ambivalent
+to be devastated | être anéanti | to be heartbroken
+` },
+    health: { label: 'Santé & médecin', prio: 2, words: `
+a GP | un médecin généraliste | a family doctor
+to see a doctor | consulter un médecin | to go to the doctor's
+a prescription | une ordonnance
+a chemist's | une pharmacie | a pharmacy
+I've got a sore throat | j'ai mal à la gorge
+I've got a temperature | j'ai de la fièvre | I've got a fever
+a headache | un mal de tête | a migraine (fort)
+to feel dizzy | avoir la tête qui tourne | to feel light-headed
+to be allergic to | être allergique à
+a painkiller | un antidouleur | paracetamol; ibuprofen
+to sprain your ankle | se fouler la cheville | to twist your ankle
+a sick note | un certificat médical | a doctor's note
+health insurance | l'assurance maladie | medical cover
+the EHIC | la carte européenne d'assurance maladie | the European Health Insurance Card
+A&E | les urgences | the emergency room (US); casualty
+to get better | aller mieux | to recover
+to come down with a cold | attraper un rhume | to catch a cold
+side effects | des effets secondaires
+` },
+    smalltalk: { label: 'Small talk & sociabilité', prio: 2, words: `
+How's it going? | Comment ça va ? | How are you doing?; How are things?
+Not bad, cheers | Pas mal, merci | Fine, thanks
+What do you do? | Tu fais quoi dans la vie ? | What do you do for a living?
+How do you know Sophie? | Comment tu connais Sophie ? | How did you two meet?
+Have you been here long? | Tu es ici depuis longtemps ? | How long have you been here?
+I'm here for six months | Je suis ici pour six mois | I'm staying for six months
+It was nice meeting you | Ravi de t'avoir rencontré | Lovely to meet you
+Let's keep in touch | Restons en contact | Let's stay in touch
+What are you up to this weekend? | Tu fais quoi ce week-end ? | Any plans for the weekend?
+Fancy a drink? | Ça te dit d'aller boire un verre ? | Do you fancy a pint?
+I'd love to, but | J'adorerais, mais | I'd like to, but
+Shall we say Friday? | On dit vendredi ? | How about Friday?
+to break the ice | briser la glace
+Small world! | Le monde est petit !
+Anyway, I'd better get going | Bon, je vais y aller | I should make a move
+It's been ages! | Ça fait une éternité ! | Long time no see!
+Let's grab a bite | On mange un morceau ? | Shall we get something to eat?
+What brings you here? | Qu'est-ce qui t'amène ici ? | What brought you to London?
+` },
   };
 
   const THEMES = {};

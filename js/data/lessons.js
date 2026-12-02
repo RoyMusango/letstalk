@@ -199,4 +199,40 @@ window.LESSONS = {
       { t: 'quiz', q: 'These findings ___ that the approach is reliable.', hint: 'Verbe nuancé (sembler indiquer)', opts: ['suggest', 'prove', 'say'], a: 'suggest', fr: 'Dernière question.' },
     ],
   },
+
+  used_to: {
+    yt: 'used to would be used to get used to explained',
+    scenes: [
+      { t: 'title', h: 'Used to, would, be used to', sub: 'Trois formes, trois sens', fr: 'Ces formes se ressemblent mais ne disent pas la même chose : une habitude terminée, un souvenir répété, ou le fait d’être habitué.' },
+      { t: 'timeline', events: [{ kind: 'habit', from: -0.95, to: -0.35, tl: 'I *used to* live in Charleroi.', fr: 'Une situation passée qui n’est plus vraie aujourd’hui.' }], fr: 'Used to décrit le passé par contraste avec le présent.' },
+      { t: 'quiz', q: 'I ___ have long hair, believe it or not.', hint: 'État passé terminé', opts: ['used to', 'would', 'am used to'], a: 'used to', expl: 'Would ne marche pas pour un état.', fr: 'À toi.' },
+      { t: 'vs', a: { h: 'USED TO + VERBE', sub: 'habitude passée', ex: [['I *used to work* late.', 'Avant, je travaillais tard.']] }, b: { h: 'BE USED TO + -ING', sub: 'être habitué', ex: [['I’m *used to working* late.', 'J’ai l’habitude de travailler tard.']] }, fr: 'Presque les mêmes mots, deux sens différents : l’un parle du passé, l’autre du présent.' },
+      { t: 'tip', tip: '<b>Get used to</b> = s’habituer, c’est un processus. Toujours suivi de <b>-ing</b> ou d’un nom.', ex: [['I’m *getting used to* the Spanish timetable.', 'Je m’habitue aux horaires espagnols.']], fr: 'Très utile pour parler d’un Erasmus.' },
+      { t: 'quiz', q: 'After three months, I’m used to ___ dinner at ten.', hint: 'have, après be used to', opts: ['having', 'have', 'had'], a: 'having', expl: 'Be used to est suivi de -ing.', fr: 'Dernière question.' },
+    ],
+  },
+
+  cleft: {
+    yt: 'cleft sentences what it is emphasis English',
+    scenes: [
+      { t: 'title', h: 'Mettre en relief', sub: 'What we need is…', fr: 'Pour insister à l’oral comme à l’écrit, l’anglais réorganise la phrase. C’est l’équivalent de « ce que…, c’est ».' },
+      { t: 'move', from: 'We need more data.', to: '*What* we need *is* more data.', note: 'What + proposition, puis is, puis l’élément mis en valeur.', fr: 'L’information importante arrive à la fin.' },
+      { t: 'quiz', q: '___ surprised me was the cost.', hint: 'Mise en relief : « ce qui »', opts: ['What', 'That', 'It'], a: 'What', expl: 'What surprised me was… : ce qui m’a surpris, c’est…', fr: 'À toi.' },
+      { t: 'move', from: 'My supervisor suggested RAG.', to: '*It was* my supervisor *who* suggested RAG.', note: 'It was… who pour une personne, it was… that pour le reste.', fr: 'L’équivalent exact de « c’est mon encadrant qui… ».' },
+      { t: 'ex', h: 'À l’oral', ex: [['*The thing is*, we don’t have the data.', 'le problème, c’est que'], ['*What I mean is*, the scope is too wide.', 'ce que je veux dire, c’est que'], ['*All* I need *is* one more week.', 'il me faut seulement']], fr: 'Ces débuts de phrase te donnent aussi le temps de réfléchir.' },
+      { t: 'quiz', q: 'The reason we chose Mistral is ___ it runs on-premise.', hint: 'Conjonction après « the reason… is »', opts: ['that', 'because of', 'why'], a: 'that', expl: 'The reason… is that : la forme la plus soignée.', fr: 'Dernière question.' },
+    ],
+  },
+
+  linking: {
+    yt: 'linking words although despite however whereas',
+    scenes: [
+      { t: 'title', h: 'Les connecteurs logiques', sub: 'although, despite, however, whereas', fr: 'Les connecteurs structurent un raisonnement. Le piège : certains veulent une phrase complète, d’autres un simple nom.' },
+      { t: 'vs', a: { h: 'ALTHOUGH', sub: '+ sujet et verbe', ex: [['*Although* it was raining, we went out.', 'Même s’il pleuvait, on est sortis.']] }, b: { h: 'DESPITE', sub: '+ nom ou -ing', ex: [['*Despite* the rain, we went out.', 'Malgré la pluie, on est sortis.']] }, fr: 'Même sens, construction différente.' },
+      { t: 'quiz', q: '___ the high cost, the bank adopted the system.', hint: 'Opposition + nom', opts: ['Despite', 'Although', 'However'], a: 'Despite', expl: 'The high cost est un nom : despite.', fr: 'À toi.' },
+      { t: 'ex', h: 'Cause, conséquence, but', ex: [['The project was delayed *due to* staff shortages.', 'cause + nom'], ['The data was biased. *As a result*, the model failed.', 'conséquence'], ['We anonymised the data *so as to* comply with the GDPR.', 'but + verbe']], fr: 'Ces trois connecteurs donnent un ton professionnel.' },
+      { t: 'tip', tip: '<b>However</b> ne relie pas deux propositions avec une simple virgule. Il ouvre une nouvelle phrase et il est suivi d’une virgule.', ex: [['The model is accurate. *However*, it is slow.']], fr: 'Erreur fréquente à l’écrit : « it is accurate, however it is slow ».' },
+      { t: 'quiz', q: 'Retail banks serve individuals, ___ investment banks serve corporations.', hint: 'Comparer deux faits opposés', opts: ['whereas', 'despite', 'so that'], a: 'whereas', expl: 'Whereas oppose deux faits : alors que.', fr: 'Dernière question.' },
+    ],
+  },
 };
