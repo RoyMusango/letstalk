@@ -218,5 +218,20 @@
     };
   }
 
-  global.Conj = { VERBS, BY_INF, PERSONS, PERSONS_SHORT, conjugate, TRAIN, NAMES, TOPIC, PRIORITY, CONTEXT_TOPIC: 'past_vs_perfect', makeItem, genItem, wrongTense, itemTable, verbView };
+  // Règle de chaque temps : forme et emploi, affichée dans l'aide et après une réponse
+  const RULES = {
+    irregular: 'Les verbes irréguliers ont un prétérit et un participe à apprendre par cœur (go, went, gone). Le prétérit sert au past simple ; le participe au present perfect, au past perfect et au passif.',
+    past_simple: 'Action terminée à un moment passé précis (yesterday, last week, in 2020, ago) : verbe + -ed ou forme irrégulière. Question et négation avec did + base verbale.',
+    present_perfect: 'Lien avec le présent : expérience (ever, never), résultat, durée qui continue (since, for), bilan (so far, yet, already). have / has + participe passé. Jamais avec une date passée.',
+    past_perfect: 'Action antérieure à un autre moment passé : had + participe passé. Typique avec by the time, already, before, when.',
+    future_perfect: 'Action terminée avant un moment futur : will have + participe passé. Souvent avec by (by Friday, by the end of the year).',
+    cond3: 'Hypothèse irréelle sur le passé : if + past perfect, puis would have + participe passé. Jamais would dans la proposition en if.',
+    passive: 'be au bon temps + participe passé : is checked, was checked, has been checked, will be checked. L’auteur de l’action, s’il compte, est introduit par by.',
+    present: 'Habitude, vérité générale : base verbale, + s à la 3e personne du singulier (she works). Question et négation avec do / does.',
+    future: 'will + base verbale pour une décision ou une prédiction ; going to pour une intention ou un indice visible ; present continuous pour un rendez-vous fixé.',
+    conditional: 'would + base verbale : hypothèse sur le présent (if + prétérit) ou demande polie (Would you…?).',
+    past_cont: 'Action en cours dans le passé, souvent interrompue : was / were + -ing. Avec while, ou face à une action au past simple.',
+  };
+
+  global.Conj = { VERBS, BY_INF, PERSONS, PERSONS_SHORT, conjugate, TRAIN, NAMES, TOPIC, PRIORITY, CONTEXT_TOPIC: 'past_vs_perfect', RULES, makeItem, genItem, wrongTense, itemTable, verbView };
 })(typeof window !== 'undefined' ? window : globalThis);
